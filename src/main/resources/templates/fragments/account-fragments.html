@@ -7,7 +7,7 @@
         <a class="account-sidebar-link nav-link" href="/user/info">Personal data</a>
         <a class="account-sidebar-link nav-link" href="/user/reset">Change password</a>
         <th:block sec:authorize="hasAuthority('ADMIN')">
-            <a class="account-sidebar-link nav-link" href="/admin/add/perfume">Add perfume</a>
+            <a class="account-sidebar-link nav-link" href="/admin/add/product">Add product</a>
             <a class="account-sidebar-link nav-link" href="/admin/perfumes">List of perfumes</a>
             <a class="account-sidebar-link nav-link" href="/admin/orders">List of all orders</a>
             <a class="account-sidebar-link nav-link" href="/admin/users">List of all users</a>
@@ -18,7 +18,7 @@
     </div>
 </th:block>
 
-<th:block th:fragment="edit-perfume-input">
+<th:block th:fragment="edit-product-input">
     <div class="form-group row">
         <label class="col-sm-4 font-weight-bold col-form-label" th:text="${title} + ':'"></label>
         <div class="col-sm-8">
@@ -33,7 +33,7 @@
     </div>
 </th:block>
 
-<th:block th:fragment="edit-perfume-select">
+<th:block th:fragment="edit-product-select">
     <div class="form-group row">
         <label class="col-sm-4 font-weight-bold col-form-label" th:text="${title} + ':'"></label>
         <div class="col-sm-8">
@@ -46,7 +46,7 @@
     </div>
 </th:block>
 
-<th:block th:fragment="add-perfume-input">
+<th:block th:fragment="add-product-input">
     <div class="col">
         <label th:text="${title} + ':'"></label>
         <input
@@ -60,7 +60,7 @@
     </div>
 </th:block>
 
-<th:block th:fragment="add-perfume-select">
+<th:block th:fragment="add-product-select">
     <div class="col">
         <label th:text="${title} + ':'"></label>
         <select th:name="${name}" class="form-control" th:classappend="${error} ? ' is-invalid'">

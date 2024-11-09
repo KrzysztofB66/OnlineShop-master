@@ -1,4 +1,4 @@
-create sequence perfume_id_seq start 109 increment 1;
+create sequence product_id_seq start 109 increment 1;
 create sequence users_id_seq start 4 increment 1;
 create sequence order_item_seq start 12 increment 1;
 create sequence orders_seq start 6 increment 1;
@@ -18,26 +18,20 @@ create table orders
     user_id      int8,
     primary key (id)
 );
-create table orders_perfumes
+create table orders_products
 (
     order_id    int8 not null,
-    perfumes_id int8 not null
+    products_id int8 not null
 );
-create table perfumes
+create table products
 (
     id                     int8 not null,
-    country                varchar(255) not null,
     description            varchar(255),
     filename               varchar(255),
-    fragrance_base_notes   varchar(255) not null,
-    fragrance_middle_notes varchar(255) not null,
-    fragrance_top_notes    varchar(255) not null,
-    perfume_gender         varchar(255) not null,
-    perfume_title          varchar(255) not null,
-    perfumer               varchar(255) not null,
+    product_title          varchar(255) not null,
+    manufacturer           varchar(255) not null,
     price                  int4 not null,
     type                   varchar(255) not null,
-    volume                 varchar(255) not null,
     year                   int4 not null,
     primary key (id)
 );
@@ -62,20 +56,27 @@ create table users
     post_index          varchar(255),
     primary key (id)
 );
-create table users_perfume_list
+create table users_product_list
 (
     user_id         int8 not null,
-    perfume_list_id int8 not null
+    product_list_id int8 not null
 );
+
 alter table if exists orders
-    add constraint FK32ql8ubntj5uh44ph9659tiih foreign key (user_id) references users;
-alter table if exists orders_perfumes
-    add constraint FK9c3l5vucp0yrrwpc0v8vk8knt foreign key (perfumes_id) references perfumes;
-alter table if exists orders_perfumes
-    add constraint FK8jft4d30d5dgvauht7ssndwau foreign key (order_id) references orders;
+    add constraint FK32ql8ubntj5uh44ph9659tiih foreign key (user_id) references users(id);
+
+alter table if exists orders_products
+    add constraint FK9c3l5vucp0yrrwpc0v8vk8knt foreign key (product_id) references products(id);
+
+alter table if exists orders_products
+    add constraint FK8jft4d30d5dgvauht7ssndwau foreign key (order_id) references orders(id);
+
 alter table if exists user_role
-    add constraint FKj345gk1bovqvfame88rcx7yyx foreign key (user_id) references users;
-alter table if exists users_perfume_list
-    add constraint FK9neiuundys2yde15o8tcybbvw foreign key (perfume_list_id) references perfumes;
-alter table if exists users_perfume_list
-    add constraint FKsnhp8qv0xdtp17dmdrhq201ym foreign key (user_id) references users;
+    add constraint FKj345gk1bovqvfame88rcx7yyx foreign key (user_id) references users(id);
+
+alter table if exists users_product_list
+    add constraint FK9neiuundys2yde15o8tcybbvw foreign key (product_list_id) references products(id);
+
+alter table if exists users_product_list
+    add constraint FKsnhp8qv0xdtp17dmdrhq201ym foreign key (user_id) references users(id);
+

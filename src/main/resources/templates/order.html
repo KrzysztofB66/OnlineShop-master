@@ -52,14 +52,14 @@
                                 <th>Price</th>
                             </tr>
                             </thead>
-                            <tbody th:each="perfume : ${order.getPerfumes()}">
+                            <tbody th:each="product : ${order.getPerfumes()}">
                             <tr>
                                 <th>
-                                    <a th:href="@{/perfume/{perfumeId} (perfumeId = ${perfume.getId()})}" th:text="${perfume.getId()}"></a>
+                                    <a th:href="@{/product/{perfumeId} (perfumeId = ${product.getId()})}" th:text="${product.getId()}"></a>
                                 </th>
-                                <th th:text="${perfume.getPerfumer()}"></th>
-                                <th th:text="${perfume.getPerfumeTitle()}"></th>
-                                <th th:text="'$' + ${perfume.getPrice()} + '.00'"></th>
+                                <th th:text="${product.getPerfumer()}"></th>
+                                <th th:text="${product.getPerfumeTitle()}"></th>
+                                <th th:text="'$' + ${product.getPrice()} + '.00'"></th>
                             </tr>
                             </tbody>
                         </table>

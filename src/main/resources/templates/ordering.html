@@ -81,14 +81,14 @@
                     <div class="col-lg-6">
                         <div class="container-fluid">
                             <div class="row" th:fragment="list">
-                                <div class="col-lg-6 d-flex align-items-stretch" th:each="perfume : ${perfumes}">
-                                    <div class="card mb-5" th:if="${perfume.getFilename()}">
-                                        <img th:src="@{/img/{path} (path = ${perfume.getFilename()})}"
+                                <div class="col-lg-6 d-flex align-items-stretch" th:each="product : ${perfumes}">
+                                    <div class="card mb-5" th:if="${product.getFilename()}">
+                                        <img th:src="@{/img/{path} (path = ${product.getFilename()})}"
                                              class="rounded mx-auto w-50">
                                         <div class="card-body text-center">
-                                            <h5 th:text="${perfume.getPerfumeTitle()}"></h5>
-                                            <h6 th:text="${perfume.getPerfumer()}"></h6>
-                                            <h6>$<span th:text="${perfume.getPrice()}"></span>.00</h6>
+                                            <h5 th:text="${product.getPerfumeTitle()}"></h5>
+                                            <h6 th:text="${product.getPerfumer()}"></h6>
+                                            <h6>$<span th:text="${product.getPrice()}"></span>.00</h6>
                                         </div>
                                     </div>
                                 </div>

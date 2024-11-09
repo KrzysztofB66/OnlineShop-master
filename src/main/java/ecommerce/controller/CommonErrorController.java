@@ -1,0 +1,26 @@
+package ecommerce.controller;
+
+import ecommerce.constants.Pages;
+import ecommerce.constants.PathConstants;
+import org.springframework.http.HttpStatus;
+import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
+import org.springframework.web.bind.annotation.RequestMapping;
+
+import javax.servlet.RequestDispatcher;
+import javax.servlet.http.HttpServletRequest;
+
+@Controller
+public class CommonErrorController {
+
+    @RequestMapping(PathConstants.ERROR)
+    public String handleError(HttpServletRequest request, Model model) {
+        Integer statusCode = (Integer) request.getAttribute(RequestDispatcher.ERROR_STATUS_CODE);
+
+        if (statusCode == HttpStatus.NOT_FOUND.value()) {
+            model.addAttribute("errorMessage", request.getAttribute(RequestDispatcher.ERROR_MESSAGE));
+            return Pages.ERROR_404; // Your custom 404 error page
+        }
+        return Pages.ERROR_500; // Your custom 500 error page
+    }
+}

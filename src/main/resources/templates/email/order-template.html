@@ -55,25 +55,25 @@
                 <p><b>Post index:</b> <span th:text="${order.getPostIndex()}" th:remove="tag"></span></p>
                 <p><b>Phone:</b> <span th:text="${order.getPhoneNumber()}" th:remove="tag"></span></p>
             </div>
-            <th:block th:each="perfume : ${order.getPerfumes()}">
+            <th:block th:each="product : ${order.getPerfumes()}">
                 <hr/>
                 <table border="0" cellpadding="0" cellspacing="0" width="100%" style="border-collapse: collapse;">
                     <tr>
                         <td style="width: 95px;" class="content">
                             <img style="width: 100%; height: auto"
-                                 th:src="@{{path} (path = ${perfume.getFilename()})}"/>
+                                 th:src="@{{path} (path = ${product.getFilename()})}"/>
                         </td>
                         <td style="width: 179px;" class="content">
-                            <p><b th:text="${perfume.getPerfumer()}"></b><br/>
+                            <p><b th:text="${product.getPerfumer()}"></b><br/>
                                 <span style="font-size: 14px">
-                                    <span th:text="${perfume.getPerfumeTitle()}"
+                                    <span th:text="${product.getPerfumeTitle()}"
                                           th:remove="tag"></span><br/>
-                            <span th:text="${perfume.getType()}" th:remove="tag"></span><br/>
-                            <span th:text="${perfume.getVolume()}" th:remove="tag"></span> ml.</span>
+                            <span th:text="${product.getType()}" th:remove="tag"></span><br/>
+                            <span th:text="${product.getVolume()}" th:remove="tag"></span> ml.</span>
                             </p>
                         </td>
                         <td style="width: 54px;" class="content">
-                            <span th:text="${perfume.getPrice()}" th:remove="tag"></span> $
+                            <span th:text="${product.getPrice()}" th:remove="tag"></span> $
                         </td>
                     </tr>
                 </table>
