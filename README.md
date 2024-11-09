@@ -11,8 +11,8 @@ Login: admin@gmail.com <br>
 Password: admin
 
 ## Used Technologies:
-
-* Spring (Boot, Data, Security)
+* Java 18
+* Spring (Boot, Data, Security) 2.6
 * JPA / Hibernate
 * PostgreSQL
 * Thymeleaf
