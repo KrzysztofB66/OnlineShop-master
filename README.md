@@ -1,8 +1,6 @@
-# :hibiscus: Perfume web store
-
-This E-commerce project built on Spring Boot.<br>
+E-commerce project built on Spring Boot.<br>
 Deployed on Amazon web services EC2.<br>
-See demo below.
+
 
 User credentials:<br>
 Login: test123@test.com <br>
@@ -34,21 +32,4 @@ Password: admin
 * Admin can add or modify product.
 * Admin can change the data of any user.
 * Admin can view orders of all users.
-
-## Screenshots
-
-Menu page      |  Product page
-:------------------------:|:-------------------------:
-![Menu page](https://i.ibb.co/rkSZ5Qq/1.png)  |  ![Product page](https://i.ibb.co/4jk3R0s/2.png)
-
-Cart  |  Ordering
-:------------------------:|:-------------------------:
-![Cart](https://i.ibb.co/mBKP5F3/3.png)  |  ![Ordering](https://i.ibb.co/WVRdRW1/4.png)
-
-Email template  |  List of orders
-:------------------------:|:-------------------------:
-![Email template](https://i.ibb.co/bmKTLPJ/email-template.jpg)  |  ![List of orders](https://i.ibb.co/Rp21f3k/5.png)
-
-User profile page  |  Add perfume page
-:------------------------:|:-------------------------:
-![User profile page](https://i.ibb.co/Fz1dB7L/6.png)  |  ![Add perfume page](https://i.ibb.co/ykX4hcG/7.png)
+]
