@@ -1,3 +1,9 @@
+Damian refactoring - controllery, dto, repository, service
+Krzysztof - configuration, constraints, domain, resorces/db/migration
+
+
+
+
 E-commerce project built on Spring Boot.<br>
 Deployed on Amazon web services EC2.<br>
 
