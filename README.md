@@ -1,4 +1,4 @@
-Damian refactoring - controllery, dto, repository, service
+Damian refactoring - controllery, dto, repository, service </br>
 Krzysztof - configuration, constraints, domain, resorces/db/migration
 
 
