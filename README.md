@@ -1,7 +1,6 @@
 Damian refactoring - controllery, dto, repository, service </br>
-Krzysztof - configuration, constraints, domain, resorces/db/migration
-
-
+Krzysztof - configuration, constraints, domain, resorces/db/migration </br>
+Andriuszka - Super Admin
 
 
 E-commerce project built on Spring Boot.<br>
